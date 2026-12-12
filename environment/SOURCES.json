@@ -1,0 +1,11 @@
+{
+  "dataset_revision": "368a695c5593f5ee7fdd741706caad8dcf4696ac",
+  "code_revision": "8caa4ff0274102b40f0aad9c161f2e37d5404388",
+  "files": {
+    "hf-test-foil.jsonl": "9d56b3acb5316cec58c8c6a91ef9c60992ea5d9ad0a037791ccf649ba6cb6bc6",
+    "hf-test-poison.jsonl": "4b688558025ce8e09c683106785d611a3ca9c43d18e8e12f6850aee5d98e701b",
+    "hf-dataset-metadata.json": "b8d83fbeba526d2026055991d9063e3f5f5117d075cf63e9ba354f2fed0e0288",
+    "collapse.pdf": "8c0684911a8fb7f9baf1d9bd80b3aa545331fef7d07b5c5481cd5744d173249e"
+  },
+  "publication": "No full dataset passages/source notebooks/checkpoints redistributed; no explicit dataset license in card or code tree."
+}
