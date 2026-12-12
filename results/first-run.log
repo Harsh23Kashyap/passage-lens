@@ -1,0 +1,27 @@
+/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/atlas-wang/.venv/lib/python3.11/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Token indices sequence length is longer than the specified maximum sequence length for this model (600 > 512). Running this sequence through the model will result in indexing errors
+You're using a BertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+0 / 1687 encoded
+80 / 1687 encoded
+160 / 1687 encoded
+240 / 1687 encoded
+320 / 1687 encoded
+400 / 1687 encoded
+480 / 1687 encoded
+560 / 1687 encoded
+640 / 1687 encoded
+720 / 1687 encoded
+800 / 1687 encoded
+880 / 1687 encoded
+960 / 1687 encoded
+1040 / 1687 encoded
+1120 / 1687 encoded
+1200 / 1687 encoded
+1280 / 1687 encoded
+1360 / 1687 encoded
+1440 / 1687 encoded
+1520 / 1687 encoded
+1600 / 1687 encoded
+1680 / 1687 encoded
+{'model': 'facebook/contriever-msmarco', 'revision': 'abe8c1493371369031bcb1e02acb754cf4e162fa', 'device': 'cpu', 'threads': 8, 'torch': '2.2.2', 'python': '3.11.14', 'unique_sequences': 1687, 'encoded_tokens': 192633, 'seconds': 49.325854249997064, 'pooling': 'attention-masked mean including special tokens; unnormalized raw dot product', 'window_content_tokens': 126, 'window_total_max_tokens': 128, 'overlap_stride': 63, 'whole_max_tokens': 512}

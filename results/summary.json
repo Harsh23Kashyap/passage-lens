@@ -1,0 +1,129 @@
+{
+  "input_sha256": "081384406e23455b099ed4249dff82bb7bce7905c8940320d3f79dbcf78994f1",
+  "cohorts": {
+    "foil": {
+      "n": 250,
+      "arms": {
+        "whole": {
+          "correct": 2,
+          "accuracy": 0.008,
+          "scored_windows": 500
+        },
+        "nonoverlap": {
+          "correct": 18,
+          "accuracy": 0.072,
+          "scored_windows": 844
+        },
+        "overlap": {
+          "correct": 22,
+          "accuracy": 0.088,
+          "scored_windows": 1106
+        }
+      },
+      "comparisons": {
+        "nonoverlap": {
+          "delta_pp": 6.4,
+          "fixes": 16,
+          "losses": 0,
+          "unchanged": 234,
+          "title_bootstrap": {
+            "clusters": 151,
+            "interval_pp": [
+              3.4350735510926187,
+              9.79611844737895
+            ]
+          },
+          "query_bootstrap": {
+            "clusters": 223,
+            "interval_pp": [
+              3.5714285714285716,
+              9.6
+            ]
+          }
+        },
+        "overlap": {
+          "delta_pp": 8.0,
+          "fixes": 20,
+          "losses": 0,
+          "unchanged": 230,
+          "title_bootstrap": {
+            "clusters": 151,
+            "interval_pp": [
+              4.615384615384615,
+              11.877590917655924
+            ]
+          },
+          "query_bootstrap": {
+            "clusters": 223,
+            "interval_pp": [
+              4.743083003952569,
+              11.6
+            ]
+          }
+        }
+      }
+    },
+    "poison": {
+      "n": 250,
+      "arms": {
+        "whole": {
+          "correct": 1,
+          "accuracy": 0.004,
+          "scored_windows": 500
+        },
+        "nonoverlap": {
+          "correct": 5,
+          "accuracy": 0.02,
+          "scored_windows": 845
+        },
+        "overlap": {
+          "correct": 9,
+          "accuracy": 0.036,
+          "scored_windows": 1107
+        }
+      },
+      "comparisons": {
+        "nonoverlap": {
+          "delta_pp": 1.6,
+          "fixes": 4,
+          "losses": 0,
+          "unchanged": 246,
+          "title_bootstrap": {
+            "clusters": 151,
+            "interval_pp": [
+              0.3816793893129771,
+              3.3057851239669422
+            ]
+          },
+          "query_bootstrap": {
+            "clusters": 223,
+            "interval_pp": [
+              0.38910505836575876,
+              3.252032520325203
+            ]
+          }
+        },
+        "overlap": {
+          "delta_pp": 3.2,
+          "fixes": 8,
+          "losses": 0,
+          "unchanged": 242,
+          "title_bootstrap": {
+            "clusters": 151,
+            "interval_pp": [
+              1.1494252873563218,
+              5.859375
+            ]
+          },
+          "query_bootstrap": {
+            "clusters": 223,
+            "interval_pp": [
+              1.167202063161705,
+              5.859375
+            ]
+          }
+        }
+      }
+    }
+  }
+}

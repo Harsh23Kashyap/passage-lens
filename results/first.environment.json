@@ -1,0 +1,16 @@
+{
+  "model": "facebook/contriever-msmarco",
+  "revision": "abe8c1493371369031bcb1e02acb754cf4e162fa",
+  "device": "cpu",
+  "threads": 8,
+  "torch": "2.2.2",
+  "python": "3.11.14",
+  "unique_sequences": 1687,
+  "encoded_tokens": 192633,
+  "seconds": 49.325854249997064,
+  "pooling": "attention-masked mean including special tokens; unnormalized raw dot product",
+  "window_content_tokens": 126,
+  "window_total_max_tokens": 128,
+  "overlap_stride": 63,
+  "whole_max_tokens": 512
+}

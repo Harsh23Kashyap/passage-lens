@@ -1,0 +1,8 @@
+{
+  "results/verification.log": "0c8545f7c7a049185ea64e78ff9240e5fffb83096c86b8ea13ab50c6f8040788",
+  "results/interval-verification.log": "b7a5853a8419ba6dda9aeef18942577426fbc8c7001bbed63e49727f175ad537",
+  "results/fresh.jsonl": "081384406e23455b099ed4249dff82bb7bce7905c8940320d3f79dbcf78994f1",
+  "results/fresh-run.log": "d6724394e2bbb84847db96d6257d2ba4088c5e94b7bf3937cfaa93df55acc016",
+  "results/fresh.environment.json": "eccec02257ce9aed0fd30d4037a6b3082572f165fb2e77c3e4bb4f1967f585ca",
+  "results/fresh-verification.json": "fd546acb94ad07a132781eb0272beeb7b031c820aa9fa417892304d6dd233d36"
+}
