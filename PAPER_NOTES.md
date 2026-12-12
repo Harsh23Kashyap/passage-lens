@@ -10,7 +10,7 @@ Five underlying effects are distinguished: answer presence, position, literal na
 
 ## Proposed bounded extension
 
-A common practical response to document dilution is passage scoring. Keep the same frozen retriever; compare whole-document mean pooling with maximum score over fixed128-token windows, stride64. Include nonoverlapping128-token windows as a conventional comparison, not just the proposed overlapping treatment. Test all250 released foil pairs and all250 poison pairs. Identical queries are paired across cohorts. Neither gold tails, evidence sentences nor poison replacement annotations are supplied to ranking. No thresholds will be tuned.
+A common practical response to document dilution is passage scoring. Keep the same frozen retriever; compare whole-document mean pooling with maximum score over fixed128-token windows including two special tokens, stride63contenttokens. Include 126-content-token stride windows (with a final end-anchored window) as a conventional comparison, not just the proposed overlapping treatment. Test all250 released foil pairs and all250 poison pairs. Identical queries are paired across cohorts. Neither gold tails, evidence sentences nor poison replacement annotations are supplied to ranking. No thresholds will be tuned.
 
 The core question is whether passage scoring improves the foil preference while failing to solve poison evidence selection. It is a bounded inference experiment on a released synthetic stress benchmark, not novel training, a new retriever or proof of fact verification. Report both cohorts and per-source-title paired uncertainty; do not promote a positive foil result alone.
 

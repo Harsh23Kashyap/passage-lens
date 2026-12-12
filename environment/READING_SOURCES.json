@@ -1,0 +1,26 @@
+{
+  "reading_ledger": {
+    "paper": "https://arxiv.org/pdf/2503.05037v2",
+    "pages": 17,
+    "layout_lines": 1208,
+    "coverage": "1\u20131208 including references and all appendix tables/figures. Wide trailing figure token labels reread with whitespace normalized after truncated output.",
+    "paper_sha256": "8c0684911a8fb7f9baf1d9bd80b3aa545331fef7d07b5c5481cd5744d173249e",
+    "repository_commit": "8caa4ff0274102b40f0aad9c161f2e37d5404388",
+    "repository_reading": [
+      "README.md complete",
+      "Benchmark_Eval.ipynb all code cells complete"
+    ],
+    "no_full_repository_read_claim": true
+  },
+  "model_card": {
+    "url": "https://huggingface.co/facebook/contriever-msmarco/blob/abe8c1493371369031bcb1e02acb754cf4e162fa/README.md",
+    "complete_read": true,
+    "pooling": "Masked mean, raw dot product",
+    "no_model_republication": true
+  },
+  "contact_sources": [
+    "https://violetpeng.github.io/",
+    "https://violetpeng.github.io/application/"
+  ],
+  "claims": "No inference results yet; role on leave and contact hold preserved."
+}
