@@ -1,0 +1,9 @@
+{
+  "PROTOCOL.md": "fcf46fe0e6d63b5ab5499dc5c2c0b06936efe50add9ccb41cc61d713ed72bfb2",
+  "environment/MODEL_HASHES.json": "72283f9e20977452c07ce4d4367017a47b9b2012f3c2cd83a89c1e06f6491eed",
+  "environment/READING_SOURCES.json": "240ad2ca32f9b7cf3c69caf249c193893a1812958e8067872f49a5d8e68c87de",
+  "environment/SOURCES.json": "5c9fb2979186a4a1bf62a0ffc2421165092764386c10cdcfce4c3b2b977a5567",
+  "study/analyze.py": "365da495963f21a0f32b7b4a57308d317e84883f7e0c628d3d2f5ffda253bc0f",
+  "study/check_results.py": "396f6b980e62c7b7e6e112fc17de15b7eff643271bda1eb49c4e65372dc4df25",
+  "study/run.py": "52f3fc4595da647955f6331aa491bfe5e733035c93f2c9d0e336970ad6b5ad9b"
+}
