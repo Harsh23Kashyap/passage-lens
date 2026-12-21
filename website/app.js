@@ -233,7 +233,7 @@ function scatter() {
       y1: y(min),
       x2: x(max),
       y2: y(max),
-      stroke: "var(--line)",
+      stroke: "var(--muted)",
       "stroke-dasharray": "4 4",
     });
     add("line", {
@@ -256,7 +256,7 @@ function scatter() {
         cy: y(r.arms.overlap.margin),
         r: 2.4,
         fill: "var(--accent)",
-        opacity: 0.6,
+        opacity: 0.8,
       });
     add(
       "text",
