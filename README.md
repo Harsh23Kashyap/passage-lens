@@ -4,7 +4,7 @@ A controlled extension of **Collapse of Dense Retrievers** (Fayyaz, Modarressi, 
 
 [Interactive review desk](https://harsh23kashyap.github.io/passage-lens/)
 
-Across250 released answer-free distractor pairs, overlapping windows raise strict evidence-document preference from 2 to 22. Across250 false-answer distractor pairs, preference rises from 1 to 9. Most pairs still fail. Ordinary passage windows already reach 18 and 5 respectively. This is a limited retrieval result, not factual verification.
+Across 250 released answer-free distractor pairs, overlapping windows raise strict evidence-document preference from 2 to 22. Across 250 false-answer distractor pairs, preference rises from 1 to 9. Most pairs still fail. Ordinary passage windows reach 18 and 5 pairs, respectively. This is a limited retrieval result, not factual verification.
 
 `PROTOCOL.md` predates inference; `FINDINGS.md` explains exact results/uncertainty/cost/limits. `PAPER_NOTES.md` records the full 17-page reading. First and fresh numeric records are preserved in `results/`; the fresh run is byte-identical. Three sealed result manifests protect first outputs, analysis and independent/fresh checks. `RUN_FREEZE.json` seals the protocol, implementation, dataset hashes and checkpoint manifest before the first forward pass.
 
