@@ -374,9 +374,12 @@ function enableEvidence() {
   ))
     element.disabled = false;
 }
-async function load() {
+async function load(retrying = false) {
+  const retry = $("retry");
+  if (retry.getAttribute("aria-disabled") === "true") return;
+  if (retrying) retry.setAttribute("aria-disabled", "true");
   clearEvidence();
-  $("retry").hidden = true;
+  if (!retrying) retry.hidden = true;
   try {
     $("load").textContent = "Loading saved scores…";
     const response = await fetch("evidence.json");
@@ -394,21 +397,24 @@ async function load() {
       }),
     );
     $("app").hidden = false;
-    $("retry").hidden = true;
     $("load").textContent =
       "500 paired records · both cohorts retained · saved scores, not live inference";
     table();
     scatter();
     render();
     enableEvidence();
+    if (document.activeElement === retry) $("pair").focus({ preventScroll: true });
+    retry.hidden = true;
   } catch (e) {
     clearEvidence();
     $("retry").hidden = false;
     $("load").textContent =
       `Saved scores could not load (${e.message}). No substitute results are shown.`;
+  } finally {
+    if (retrying) retry.removeAttribute("aria-disabled");
   }
 }
-$("retry").onclick = load;
+$("retry").onclick = () => load(true);
 document.querySelectorAll(".cohort").forEach(
   (b) =>
     (b.onclick = () => {
